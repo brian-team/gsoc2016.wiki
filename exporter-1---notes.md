@@ -74,7 +74,7 @@ between differential equations and other types which do not need exposure.
                 dynamics.add_state_variable(sv_)
 ```
 
-Initializing state variabls on start.
+Initializing state variables on start.
 
 ```Python
         onstart = lems.OnStart()
