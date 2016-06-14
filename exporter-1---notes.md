@@ -155,10 +155,10 @@ from `namespace` to it.
 ```
 
 
-Futhermore, two objects deserve more attention: `lems_units` and `lems_dims`. Both are defined
+Furthermore, two objects deserve more attention: `lems_units` and `lems_dims`. Both are defined
 by a function implemented in `supporting` submodule. From `NeuroMLCoreDimensions`
-we read all accepted by NeuroMl dimensions and units. If those are not supported
-we raise rrrors. In the future we could make define our dimension/unit in that case.
+we read all accepted by NeuroML dimensions and units. If those are not supported
+we raise errors. In the future we could define our own dimension/unit in that case.
 
 ```Python
 nml_dims = read_nml_dims(nmlcdpath=nmlcdpath)
