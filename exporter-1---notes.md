@@ -170,7 +170,7 @@ nml_units = read_nml_units(nmlcdpath=nmlcdpath)
 - change exporter structure to class - it will allow to build lems and neuroml
 models separately and merge it together;
 
-- build xml file with Constants
+- ~~build xml file with Constants~~
 
 - support for unknown unit/dimension
 
