@@ -17,4 +17,14 @@ This week I managed to finish LEMS exporter with refractoriness and tested it on
 
 ### Week 4 (17.06.16)
 
+First part of the week I spent solving bugs in lemsexporter and testing more examples.
+I didn't add automatic test cases as I planned a week ago, because I realized that
+it is that straightforward. At least I have now some idea how to implement it now.
+Moreover, the `LEMSUnitsConstants.xml` LEMS file was added to 
+support more units. In the near future I'm going to add not only NeuroML
+default units but all existing in Brian2. It's kind of tricky because for some of them
+we need to introduce new dimensions definitions.
+Recently I started working on code generation mechanism to provide better integration
+with Brian2 syntax.
+
 ### Week 5 (24.06.16)
