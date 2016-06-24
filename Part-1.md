@@ -28,3 +28,12 @@ Recently I started working on code generation mechanism to provide better integr
 with Brian2 syntax.
 
 ### Week 5 (24.06.16)
+
+In the last days before midterm evaluation I started working on how to automatize testing and
+add code generation mechanism. I got some code snippet from my mentor, which allowed me
+to better understand how to implement my own `Device`. As I didn't have experience with that
+functionality of Brian it took me a while to get my mind around it. Second thing was
+restructuring `lemsexporter` to class. In the future it will allow to better combine
+LEMS and NeuroML part of the exporter.
+Moreover, I checked my function on more sophisticated examples like Hodgkin-Huxley model. 
+I found some bugs and started working on improvement.
