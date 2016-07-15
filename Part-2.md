@@ -10,4 +10,9 @@ After passing midterm evaluation I focused more on code generation mechanism. I 
 
 This week I restructured my project and improved examples to show two currently supported methods of exporting Brian2 code. We had some problems with supporting networks in LEMS and with initialization of each neuron separately inside the network, so currently we use `MultiInstantiate`. It wasn't that easy, because some `pylems` methods were unable to create XML structure serving our purposes. In order to fix that I contributed to `pylems` repository. Next week I am going to take a look at synapses creation and how to connect neuron in LEMS. Besides I will dedicate some time to create `StateMonitor` and `SpikeMonitor` validator.
 
-### Week 8 ()
+### Week 8 (15.07.2016)
+
+Recently I extended exporter to support `StateMonitors` and `SpikeMonitors`. In order to achieve this I had to restructure my code a bit again. On the way I stumbled across some problems with `pylems` module, which at the very beginning I tried to solve just by naive monkey patching, but eventually I decided to contribute to `pylems` repository which is a way better solution. Furthermore, as neither `pylems` nor `neuroml` support `Simulation` tag I had to write my own class extending their functionalities. I decided to use DOM XML structure which is quite flexible solution. Another thing is that currently I have some minor problems with spikes recordings, because LEMS saving to file is somehow counter-intuitive for me. Fortunately I guess that I am on the right track. A plan for the next week is to write Synapses support.
+
+
+### Week 9 (22.07.2016)
