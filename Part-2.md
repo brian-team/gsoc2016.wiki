@@ -24,3 +24,7 @@ This week I focused on updating functionalities of my exporter to extend it in a
 ### Week 11 (05.08.2016)
 
 After the break I came back to the issues reported in the repository. I started from adding recording of voltage to XML simulation when user calls StateMonitor. The bug in CGM example as fixed as well. After that I moved towards working on testing example. In order to make it easier I introduced `setup.py` file and treated `brian2lems` as a separate module. Now automatic tests validated simulation used all the time for visual testing. Next week I am going to finally take a closer look at Synapses export and think of wrapping up what I did so far.
+
+### Week 12 (12.08.2016)
+
+This week I was wrapping up the project, polishing docstrings and started working on final description of my attempt, which is needed to pass the Final Evaluation of GSOC. There are some things which I failed to do. For instance: implementing synapses appeared to be more complex part than I assumed, but this is something I would like to finish even after the period of the project. Moreover, I think that I was getting close to implement network input, but to make it properly I need to have Synapses part defined well. All in all, plan for next few days is to complete description of the project, fix some bugs and if time allows move forward with synapses and network inputs.
