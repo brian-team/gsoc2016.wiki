@@ -1,7 +1,7 @@
 NeuroML2/LEMS exporter - developer guide
 ========================================
 
-Main work is done in `lemsexport.py` module. It consists of two main classes:
+Main work of the exporter is done in `lemsexport.py` module. It consists of two main classes:
 
 - `NMLExporter` - responsible for building NeuroML2/LEMS model.
 
@@ -100,7 +100,7 @@ In many places of the code a dictionary `self._model_namespace` is used. As LEMS
 
 ## LEMSDevice
 
-LEMSDevice allows to take advantage of Brian2 code generation mechanism. It makes usage of the module easier, as it means for user that they just need to overwrite `all_devices` dictionary imported from `brian2` by importing it from `brian2lems.lemsexport` and set device `neuroml2` like this:
+LEMSDevice allows to take advantage of Brian2 code generation mechanism. It makes usage of the module easier, as it means for user that they just need to import `brian2lems.lemsexport` and set device `neuroml2` like this:
 
 ```Python
 from brian2lems.lemsexport import all_devices
