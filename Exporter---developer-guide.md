@@ -74,7 +74,15 @@ Until this point the whole model is stored in `self._model`, because method `add
             self.add_spikemonitor(obj, filename=recordingsname)
 ```
 
-At the end, a simulation tag is built and added with a target pointing to it.
+Some of the NeuroML structures are already implemented in `supporting.py`. For example:
+
+- `NeuroMLSimulation` - describes Simulation, adds plot and lines, adds outputfiles for spikes and voltage recordings;
+
+- `NeuroMLSimpleNetwork` - creates a network of cells given some ComponentType;
+
+- `NeuroMLTarget` - picks target for simulation runner.
+
+At the end of the model parsing, a simulation tag is built and added with a target pointing to it.
 
 ```Python
         simulation = self._simulation.build()
